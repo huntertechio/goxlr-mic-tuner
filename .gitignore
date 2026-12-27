@@ -1,0 +1,9 @@
+.venv/
+build/
+dist/
+runs/
+backup/
+__pycache__/
+*.spec
+*.log
+*.wav
